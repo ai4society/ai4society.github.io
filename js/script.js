@@ -9,10 +9,10 @@ let highlights = []; // Array to store all highlighted elements
 let currentIndex = -1; // Index of the currently selected highlight
 
 // Add an event listener to the search button element
-searchBtn.addEventListener('click', searchHandler);
+searchBtn?.addEventListener('click', searchHandler);
 
 // Add an event listener to the enter key on the search input element
-searchInput.addEventListener('keydown', function(event) {
+searchInput?.addEventListener('keydown', function(event) {
   if (event.key === 'Enter') {
     searchHandler();
   }
@@ -54,7 +54,7 @@ function searchHandler() {
 }
 
 // Add an event listener to the next button element
-nextBtn.addEventListener('click', function () {
+nextBtn?.addEventListener('click', function () {
   if (highlights.length === 0) {
     return;
   }
@@ -67,7 +67,7 @@ nextBtn.addEventListener('click', function () {
 });
 
 // Add an event listener to the previous button element
-prevBtn.addEventListener('click', function () {
+prevBtn?.addEventListener('click', function () {
   if (highlights.length === 0) {
     return;
   }
